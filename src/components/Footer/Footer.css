@@ -1,0 +1,10 @@
+.footer {
+  padding: 96px 32px 48px;
+  text-align: center;
+  background: var(--color-bg-primary);
+}
+
+.footer__invite {
+  color: var(--color-text-secondary);
+  margin: 0 0 32px;
+}
