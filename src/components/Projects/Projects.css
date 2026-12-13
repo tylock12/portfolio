@@ -20,3 +20,21 @@
   color: var(--color-blue);
   cursor: pointer;
 }
+
+.projects__more:hover,
+.projects__more:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-bg-primary);
+}
+
+@media (max-width: 1024px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
