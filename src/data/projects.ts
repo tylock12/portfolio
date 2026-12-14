@@ -17,7 +17,7 @@ export const projects: Project[] = [
     name: "Mesh AI",
     description: [
       "A full-stack AI assistant that answers questions over uploaded PDF documents.",
-      "Deployed on AWS EC2 with Docker Compose, Caddy, and GitHub Actions CI.",
+      "Deployed on AWS EC2 with Docker Compose and Caddy. The live server is currently offline.",
     ],
     image: "/placeholder.svg",
     githubUrl: "https://github.com/tylock12/ai-se_project_mesh-ai",
@@ -28,7 +28,7 @@ export const projects: Project[] = [
     name: "Flashcards",
     description: [
       "A flashcard app for studying, built with React and TypeScript.",
-      "Describe a feature or the tools you used here.",
+      "Built with React and TypeScript, with cards you can flip to test yourself.",
     ],
     image: "/placeholder.svg",
     githubUrl: "https://github.com/tylock12/ai-se_project_flashcards",
