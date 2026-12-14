@@ -2,14 +2,25 @@ import type { Project } from "../types";
 
 export const projects: Project[] = [
   {
-    id: "project-one",
-    name: "Project One",
+    id: "workspacehub",
+    name: "WorkspaceHub",
     description: [
-      "A short paragraph about what this project does.",
-      "A second paragraph about a feature or the tools you used.",
+      "A multi-tenant workspace app for managing projects, tasks, comments, and bookings.",
+      "Built with React, TypeScript, Express, and MongoDB, with role-based permissions.",
     ],
     image: "/placeholder.svg",
-    githubUrl: "https://github.com/your-username/project-one",
-    liveUrl: "https://your-project-one.example.com",
+    githubUrl: "https://github.com/tylock12/ai-se_project_workspacehub",
+    liveUrl: "https://ai-se-project-workspacehub-v9j3.vercel.app",
+  },
+  {
+    id: "mesh-ai",
+    name: "Mesh AI",
+    description: [
+      "A full-stack AI assistant that answers questions over uploaded PDF documents.",
+      "Deployed on AWS EC2 with Docker Compose, Caddy, and GitHub Actions CI.",
+    ],
+    image: "/placeholder.svg",
+    githubUrl: "https://github.com/tylock12/ai-se_project_mesh-ai",
+    liveUrl: "https://52.15.202.239.sslip.io",
   },
 ];
