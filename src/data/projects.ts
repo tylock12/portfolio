@@ -23,4 +23,15 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/tylock12/ai-se_project_mesh-ai",
     liveUrl: "https://52.15.202.239.sslip.io",
   },
+  {
+    id: "flashcards",
+    name: "Flashcards",
+    description: [
+      "A flashcard app for studying, built with React and TypeScript.",
+      "Describe a feature or the tools you used here.",
+    ],
+    image: "/placeholder.svg",
+    githubUrl: "https://github.com/tylock12/ai-se_project_flashcards",
+    liveUrl: "https://github.com/tylock12/ai-se_project_flashcards",
+  },
 ];
