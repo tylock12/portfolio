@@ -1,0 +1,40 @@
+.projects {
+  padding: 96px 32px;
+  background: var(--color-bg-primary);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.projects__more {
+  margin-top: 32px;
+  padding: 12px 24px;
+  border: 1px solid var(--color-blue);
+  border-radius: 8px;
+  background: none;
+  color: var(--color-blue);
+  cursor: pointer;
+}
+
+.projects__more:hover,
+.projects__more:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-bg-primary);
+}
+
+@media (max-width: 1024px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
