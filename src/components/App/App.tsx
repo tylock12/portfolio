@@ -10,8 +10,8 @@ export default function App() {
     <div className="app">
       <Header />
       <Hero />
-      <Skills />
       <Projects />
+      <Skills />
       <Footer />
     </div>
   );

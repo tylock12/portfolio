@@ -8,11 +8,11 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <li className="project-card">
-      <img
-        className="project-card__image"
-        src={project.image}
-        alt={`Screenshot of ${project.name}`}
-      />
+      <div
+        className={`project-card__header project-card__header--${project.id}`}
+      >
+        <span>{project.name}</span>
+      </div>
       <h3 className="project-card__name">{project.name}</h3>
       {project.description.map((paragraph) => (
         <p key={paragraph} className="project-card__description">
@@ -21,10 +21,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
       ))}
       <div className="project-card__links">
         <a href={project.githubUrl} target="_blank" rel="noreferrer">
-          Code
+          <span aria-hidden="true">⌥</span> Code
         </a>
         <a href={project.liveUrl} target="_blank" rel="noreferrer">
-          Live
+          <span aria-hidden="true">↗</span> Live
         </a>
       </div>
     </li>

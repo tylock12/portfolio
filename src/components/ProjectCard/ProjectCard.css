@@ -8,6 +8,27 @@
   background: var(--color-bg-primary);
 }
 
+.project-card__header {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.project-card__header--workspacehub {
+  background: #eef4ff;
+}
+
+.project-card__header--flashcards {
+  background: #c5e0fc;
+}
+
+.project-card__header--mesh-ai {
+  background: #fff7ec;
+}
+
 .project-card__image {
   width: 100%;
   height: 200px;
@@ -18,7 +39,7 @@
 .project-card__name {
   margin: 20px 20px 8px;
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-text-primary);
 }
 
