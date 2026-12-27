@@ -11,11 +11,11 @@ export function Header() {
         <a className="header__link" href="#home">
           Home
         </a>
-        <a className="header__link" href="#skills">
-          Skills
-        </a>
         <a className="header__link" href="#projects">
           Projects
+        </a>
+        <a className="header__link" href="#skills">
+          Skills
         </a>
         <a className="header__link" href="#contact">
           Contact
