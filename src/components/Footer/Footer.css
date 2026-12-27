@@ -5,6 +5,7 @@
 }
 
 .footer__invite {
+  max-width: 480px;
+  margin: 0 auto 40px;
   color: var(--color-text-secondary);
-  margin: 0 0 32px;
 }
