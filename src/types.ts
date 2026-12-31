@@ -8,6 +8,7 @@ export interface Profile {
   locationUrl: string;
   locationText: string;
   resume: string;
+  twitterUrl: string;
 }
 
 export interface Project {
