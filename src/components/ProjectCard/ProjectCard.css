@@ -1,0 +1,75 @@
+.project-card {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--color-bg-primary);
+}
+
+.project-card__header {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.project-card__header--workspacehub {
+  background: #eef4ff;
+}
+
+.project-card__header--flashcards {
+  background: #c5e0fc;
+}
+
+.project-card__header--mesh-ai {
+  background: #fff7ec;
+}
+
+.project-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-card__name {
+  margin: 20px 20px 8px;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+}
+
+.project-card__description {
+  margin: 0 20px 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.project-card__links {
+  display: flex;
+  gap: 12px;
+  margin: auto 20px 20px;
+}
+
+.project-card__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  color: var(--color-text-primary);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.project-card__links a:hover,
+.project-card__links a:focus-visible {
+  border-color: var(--color-blue);
+  color: var(--color-blue);
+}

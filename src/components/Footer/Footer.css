@@ -1,0 +1,20 @@
+.footer {
+  padding: 96px 32px 48px;
+  text-align: center;
+  background: var(--color-bg-primary);
+}
+
+.footer h2 {
+  font-size: 36px;
+  font-weight: 400;
+  margin: 0 0 16px;
+  color: var(--color-text-primary);
+}
+
+.footer__invite {
+  max-width: 480px;
+  margin: 0 auto 40px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
